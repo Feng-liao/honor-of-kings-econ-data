@@ -1,4 +1,4 @@
- import excel "C:\Users\86156\Desktop\equip_with_assetuncut.xlsx", sheet("equip_with_assetuncut") firstrow clear
+ import excel "C:\Users\86156\Desktop\data.xlsx", sheet("equip_with_assetuncut") firstrow clear
  drop if 专精 ==1
  destring Assetuncut,replace
 	
